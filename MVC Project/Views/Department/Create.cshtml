@@ -1,0 +1,39 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Create";
+}
+
+<form asp-action="Create" method="post" class="p-4 border rounded shadow-sm bg-light">
+
+  <partial name="PartialViews/_ButtonsPartialView"></partial>
+
+    <div class="mb-3">
+        <label asp-for="CreatedBy" class="form-label"></label>
+        <input asp-for="CreatedBy" class="form-control" />
+        <span asp-validation-for="CreatedBy" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="CreatedOn" class="form-label"></label>
+        <input asp-for="CreatedOn" class="form-control" />
+        <span asp-validation-for="CreatedOn" class="text-danger"></span>
+    </div>
+    
+    <div class="mb-3">
+        <label asp-for="LastModification" class="form-label"></label>
+        <input asp-for="LastModification" class="form-control" />
+        <span asp-validation-for="LastModification" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="LastModifiedBy" class="form-label"></label>
+        <input asp-for="LastModifiedBy" class="form-control" />
+        <span asp-validation-for="LastModifiedBy" class="text-danger"></span>
+    </div>
+
+
+   
+  
+
+    <input type="submit" value="Submit" class="btn btn-primary" />
+</form>
+
+

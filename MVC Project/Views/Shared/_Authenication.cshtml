@@ -1,0 +1,76 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Creative Colorlib SignUp Form";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- CSS Files -->
+    <link href="~/css/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="~/css/AuthStyle.css" rel="stylesheet" type="text/css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- main -->
+    <div class="main-w3layouts wrapper">
+        <h1>@ViewData["Title"]</h1>
+
+        <div class="main-agileinfo">
+            <div class="agileits-top">
+                <form asp-action="Register" method="post">
+                    <input class="text" type="text" name="Username" placeholder="Username" required>
+                    <input class="text email" type="email" name="Email" placeholder="Email" required>
+                    <input class="text" type="password" name="Password" placeholder="Password" required>
+                    <input class="text w3lpass" type="password" name="ConfirmPassword" placeholder="Confirm Password" required>
+
+                    <div class="wthree-text">
+                        <label class="anim">
+                            <input type="checkbox" class="checkbox" required>
+                            <span>I Agree To The Terms & Conditions</span>
+                        </label>
+                        <div class="clear"></div>
+                    </div>
+
+                    <input type="submit" value="SIGNUP">
+                </form>
+
+                <p>Already have an account? <a asp-action="Login">Login Now!</a></p>
+            </div>
+        </div>
+
+        <!-- copyright -->
+        <div class="colorlibcopy-agile">
+            <p>
+                © 2025 Colorlib Signup Form. All rights reserved | Design by
+                <a href="https://colorlib.com/" target="_blank">Colorlib</a>
+            </p>
+        </div>
+        <div>
+            @RenderBody()
+        </div>
+        @RenderSection("Validation", required: false)
+
+        <!-- bubbles -->
+        <ul class="colorlib-bubbles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+</body>
+</html>
